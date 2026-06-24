@@ -73,9 +73,7 @@ The confusion matrix and classification report (precision, recall, F1-score) in 
 ```
 email-spam-detection/
 ├── code.ipynb                # Main notebook: cleaning, TF-IDF, XGBoost model, evaluation
-├── requirements.txt          # Python dependencies
 ├── README.md                 # Project documentation (this file)
-└── .gitignore                # Files/folders excluded from version control
 ```
 
 > 💡 Tip: consider renaming `code.ipynb` to something more descriptive, like `Email_Spam_Detection.ipynb`, before pushing to GitHub.
